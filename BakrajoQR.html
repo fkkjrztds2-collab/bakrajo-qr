@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bakrajo QR</title>
+
+    <style>
+        @keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+        body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(-45deg, #6CABDD, #4a90e2, #7360F2, #25D366);
+    background-size: 400% 400%;
+
+    animation: gradientMove 10s ease infinite;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+
+        .container {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 400px;
+}
+
+        h1 {
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+
+        p {
+            color: gray;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: block;
+            text-decoration: none;
+            color: white;
+            padding: 18px;
+            margin: 10px 0;
+            border-radius: 10px;
+            font-size: 20px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        .whatsapp {
+            background: #25D366;
+        }
+
+        .telegram {
+            background: #0088cc;
+        }
+
+        .viber {
+            background: #7360F2;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Send Files</h1>
+    <p>Choose an app and send your files for printing</p>
+
+    <a class="btn whatsapp" href="https://wa.me/9647701526523">WhatsApp</a>
+
+    <a class="btn telegram" href="https://t.me/ibrahim4964">Telegram</a>
+
+    <a class="btn viber" href="viber://chat?number=9647701526523">Viber</a>
+
+    
+</div>
+
+</body>
+</html>
